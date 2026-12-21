@@ -1,0 +1,1 @@
+[{"id": "7801bc30-7ca3-3d65-ede5-4699bdedbbc1", "name": "auto_pk", "dataType": "integer", "primaryKeyIndex": 0, "size": 64}, {"id": "d28b8363-712f-52aa-d0bf-72360c5b9a45", "name": "geometry", "dataType": "geometry", "geometryType": "POINT", "geometryCRS": "EPSG:3793"}]
